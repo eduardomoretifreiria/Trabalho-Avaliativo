@@ -1,0 +1,176 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo do site */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111827;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header{
+    background-color: #1f2937;
+    padding: 20px;
+    border-bottom: 3px solid #3b82f6;
+}
+
+.logo{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.container-cabecalho{
+    max-width: 1000px;
+    margin: auto;
+}
+
+.cabecalho-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Informações do herói */
+.hero-info h1{
+    font-size: 35px;
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.hero-info p{
+    font-size: 16px;
+}
+
+/* Navegação */
+.nav-interacao ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav-interacao a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-interacao a:hover{
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Botão padrão */
+.botao-borda{
+    border: 2px solid #3b82f6;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: transparent;
+    color: white;
+}
+
+/* Conteúdo principal */
+main{
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+/* Cards */
+.card{
+    background-color: #1f2937;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.card h2{
+    margin-bottom: 15px;
+    color: #60a5fa;
+}
+
+/* Imagens */
+.card img{
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* Listas */
+.card ul,
+.card ol{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.card li{
+    margin-bottom: 10px;
+}
+
+/* Formulário */
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+input,
+textarea{
+    margin-bottom: 15px;
+    background-color: #111827;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+textarea{
+    resize: none;
+}
+
+button{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #2563eb;
+}
+
+/* Rodapé */
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #1f2937;
+    margin-top: 20px;
+    border-top: 3px solid #3b82f6;
+}
+
+/* Responsividade */
+@media(max-width: 768px){
+
+    .cabecalho-inner{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-interacao ul{
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .hero-info h1{
+        font-size: 28px;
+    }
+
+}
